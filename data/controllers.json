@@ -1,0 +1,26 @@
+[
+  {
+    "id": "master",
+    "cert_cn": "master.local",
+    "restart": 1,
+    "apparatus": [
+      "M7"
+    ]
+  },
+  {
+    "id": "backup",
+    "cert_cn": "backup.local",
+    "restart": 3,
+    "apparatus": [
+      "M7"
+    ]
+  },
+  {
+    "id": "other",
+    "cert_cn": "other.local",
+    "restart": 1,
+    "apparatus": [
+      "M8"
+    ]
+  }
+]

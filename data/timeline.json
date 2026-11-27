@@ -1,0 +1,121 @@
+[
+  {
+    "at": 10,
+    "kind": "仪器动作",
+    "ref": "M7",
+    "facts": {
+      "id": "op7",
+      "step": "prepare",
+      "wire": "accepted"
+    }
+  },
+  {
+    "at": 14,
+    "kind": "回执",
+    "ref": "M7",
+    "facts": {
+      "id": "op7",
+      "wire": "done"
+    }
+  },
+  {
+    "at": 20,
+    "kind": "仪器动作",
+    "ref": "M7",
+    "facts": {
+      "id": "op8",
+      "step": "position",
+      "wire": "timeout"
+    }
+  },
+  {
+    "at": 24,
+    "kind": "失联",
+    "ref": "master",
+    "facts": {}
+  },
+  {
+    "at": 26,
+    "kind": "请求接替",
+    "ref": "E41",
+    "facts": {
+      "approval": "A72",
+      "request": "swap3"
+    }
+  },
+  {
+    "at": 28,
+    "kind": "回执",
+    "ref": "M7",
+    "facts": {
+      "kind": "owner-boundary",
+      "wire": "unknown"
+    }
+  },
+  {
+    "at": 31,
+    "kind": "回执",
+    "ref": "M8",
+    "facts": {
+      "id": "op9",
+      "wire": "done"
+    }
+  },
+  {
+    "at": 35,
+    "kind": "批准撤回",
+    "ref": "A72",
+    "facts": {}
+  },
+  {
+    "at": 45,
+    "kind": "回执",
+    "ref": "M7",
+    "facts": {
+      "kind": "owner-boundary",
+      "wire": "confirmed"
+    }
+  },
+  {
+    "at": 52,
+    "kind": "回执",
+    "ref": "M7",
+    "facts": {
+      "id": "op8",
+      "wire": "running"
+    }
+  },
+  {
+    "at": 59,
+    "kind": "旧端返回",
+    "ref": "master",
+    "facts": {
+      "id": "op8",
+      "wire": "done"
+    }
+  },
+  {
+    "at": 62,
+    "kind": "仪器复核",
+    "ref": "M7",
+    "facts": {
+      "id": "op8",
+      "wire": "done"
+    }
+  },
+  {
+    "at": 84,
+    "kind": "重新批准",
+    "ref": "A74",
+    "facts": {}
+  },
+  {
+    "at": 90,
+    "kind": "请求接替",
+    "ref": "E41",
+    "facts": {
+      "approval": "A74",
+      "request": "swap4"
+    }
+  }
+]

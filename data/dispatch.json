@@ -1,0 +1,34 @@
+[
+  {
+    "id": "A71",
+    "order": "E41",
+    "controller": "master",
+    "generation": 1,
+    "since": 0,
+    "until": 120
+  },
+  {
+    "id": "A72",
+    "order": "E41",
+    "controller": "backup",
+    "generation": 3,
+    "since": 25,
+    "until": 90
+  },
+  {
+    "id": "A73",
+    "order": "E42",
+    "controller": "other",
+    "generation": 1,
+    "since": 0,
+    "until": 200
+  },
+  {
+    "id": "A74",
+    "order": "E41",
+    "controller": "backup",
+    "generation": 4,
+    "since": 84,
+    "until": 200
+  }
+]
