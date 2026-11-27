@@ -1,0 +1,49 @@
+[
+  {
+    "person": "eng-a",
+    "identity": "vendor:U22",
+    "employer": "vendor",
+    "products": [
+      "LX"
+    ],
+    "active": [
+      0,
+      110
+    ]
+  },
+  {
+    "person": "eng-a",
+    "identity": "facility:F09",
+    "employer": "facility",
+    "products": [],
+    "active": [
+      0,
+      200
+    ]
+  },
+  {
+    "person": "watch",
+    "identity": "facility:F15",
+    "employer": "facility",
+    "products": [],
+    "assets": [
+      "B51"
+    ],
+    "active": [
+      0,
+      200
+    ]
+  },
+  {
+    "person": "other",
+    "identity": "vendor:U52",
+    "employer": "vendor",
+    "products": [
+      "QM"
+    ],
+    "active": [
+      0,
+      200
+    ]
+  }
+]

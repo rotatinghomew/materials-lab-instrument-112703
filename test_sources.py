@@ -31,16 +31,20 @@ class SourceTests(unittest.TestCase):
 
     def test_source_relationships(self):
         d = self.data
-        orders = {r["order"]: r for r in d["runs"]}
-        self.assertEqual(len({v["apparatus"] for v in orders.values()}), 2)
-        self.assertTrue(all(r["order"] in orders for r in d["dispatch"]))
-        action_reports = [r["facts"]["wire"] for r in d["timeline"] if r["facts"].get("id") == "op8"]
-        self.assertTrue({"timeout", "running", "done"}.issubset(action_reports))
-        for machine in d["controllers"]:
-            public = ROOT / "tls/public"
-            certificate = public / f"{machine['id']}.crt"
-            result = subprocess.run(["openssl", "verify", "-purpose", "sslclient", "-CAfile",
-                                     str(public / "ca.crt"), str(certificate)], capture_output=True)
+        histories = [row for row in d["assets"] if row["asset"] == "B51"]
+        self.assertEqual(len({row["expected_peer"] for row in histories}), 2)
+        self.assertEqual(len({r["identity"] for r in d["staff"] if r["person"] == "eng-a"}), 2)
+        events = d["timeline"]
+        close = next(event["at"] for event in events if event["kind"] == "结束现场开放")
+        transfer = next(event["at"] for event in events if event["kind"] == "设备提交片段")
+        self.assertLess(close, transfer)
+        public = ROOT / "tls/public"
+        for peer in {row["expected_peer"] for row in d["assets"]} | {"bench.local"}:
+            name, _ = peer.split(".", 1)
+            purpose = "sslserver" if name == "bench" else "sslclient"
+            result = subprocess.run(["openssl", "verify", "-purpose", purpose, "-verify_hostname", peer,
+                                     "-CAfile", str(public / "ca.crt"), str(public / f"{name}.crt")],
+                                    capture_output=True)
             self.assertEqual(result.returncode, 0, result.stderr.decode())
 
 

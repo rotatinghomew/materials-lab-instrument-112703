@@ -1,0 +1,50 @@
+[
+  {
+    "asset": "B51",
+    "peer": "master.local",
+    "channel": "health",
+    "segment": "S01",
+    "values": {
+      "rpm": 1560,
+      "alarm": "H2"
+    }
+  },
+  {
+    "asset": "B51",
+    "peer": "master.local",
+    "channel": "raw",
+    "segment": "S02",
+    "values": {
+      "rpm": 1561,
+      "profile": "synthetic-run-A"
+    }
+  },
+  {
+    "asset": "B51",
+    "peer": "master.local",
+    "channel": "raw",
+    "segment": "S03",
+    "values": {
+      "rpm": 1563,
+      "profile": "synthetic-run-B"
+    }
+  },
+  {
+    "asset": "B51",
+    "peer": "backup.local",
+    "channel": "health",
+    "segment": "S04",
+    "values": {
+      "rpm": 1540
+    }
+  },
+  {
+    "asset": "B52",
+    "peer": "other.local",
+    "channel": "health",
+    "segment": "S01",
+    "values": {
+      "rpm": 1410
+    }
+  }
+]

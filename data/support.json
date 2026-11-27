@@ -1,0 +1,23 @@
+[
+  {
+    "ticket": "T51",
+    "asset": "B51",
+    "vendor": "vendor",
+    "channels": [
+      "health",
+      "raw"
+    ],
+    "watch": [
+      "facility:F15"
+    ]
+  },
+  {
+    "ticket": "T52",
+    "asset": "B52",
+    "vendor": "vendor",
+    "channels": [
+      "health"
+    ],
+    "watch": []
+  }
+]

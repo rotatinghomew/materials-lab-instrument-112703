@@ -1,0 +1,23 @@
+[
+  {
+    "asset": "B51",
+    "product": "LX",
+    "expected_peer": "master.local",
+    "effective": 0,
+    "ingress": "bench.local"
+  },
+  {
+    "asset": "B52",
+    "product": "LX",
+    "expected_peer": "other.local",
+    "effective": 0,
+    "ingress": "bench.local"
+  },
+  {
+    "asset": "B51",
+    "product": "LX",
+    "expected_peer": "backup.local",
+    "effective": 65,
+    "ingress": "bench.local"
+  }
+]
